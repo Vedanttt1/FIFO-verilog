@@ -27,7 +27,7 @@ The FIFO can store four 8-bit data values and follows the First-In First-Out (FI
 - `README.md` – Project documentation
 
 
-- ## Post-Synthesis Schematic
+## Post-Synthesis Schematic
 
 The following schematic shows the synthesized gate-level representation of the 4×8 FIFO design generated using Xilinx Vivado.
 
